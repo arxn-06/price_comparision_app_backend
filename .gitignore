@@ -1,0 +1,145 @@
+.env
+# ==================================================
+# Dependencies
+# ==================================================
+node_modules/
+vendor/
+
+# ==================================================
+# Build Output
+# ==================================================
+dist/
+build/
+coverage/
+out/
+.next/
+.cache/
+
+# ==================================================
+# Logs
+# ==================================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==================================================
+# Environment Variables
+# ==================================================
+.env
+.env.*
+!.env.example
+
+# ==================================================
+# OS Files
+# ==================================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==================================================
+# IDE / Editor
+# ==================================================
+.vscode/
+.idea/
+*.iml
+
+# ==================================================
+# Temporary Files
+# ==================================================
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+
+# ==================================================
+# Node
+# ==================================================
+package-lock.json.bak
+npm-cache/
+
+# ==================================================
+# Python
+# ==================================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ==================================================
+# Machine Learning
+# ==================================================
+# NOTE: "models/" (bare, no leading slash) was here and is intentionally
+# removed - gitignore matches a bare directory name ANYWHERE in the
+# tree, which was silently matching this Node.js app's own src/models/
+# (Mongoose schemas) and tests/integration/models/ - neither of which
+# is an ML artifact. This project has no ML checkpoints to ignore; if
+# one is ever added, scope it explicitly (e.g. "/checkpoints/models/")
+# rather than reintroducing a bare "models/" that matches anywhere.
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.keras
+*.joblib
+*.pkl
+
+security-monitor/backend/node_modules/
+security-monitor/backend/.env
+security-monitor/backend/.env.*
+!security-monitor/backend/.env.example
+security-monitor/frontend/node_modules/
+security-monitor/frontend/dist/
+security-monitor/frontend/.env
+security-monitor/frontend/.env.*
+!security-monitor/frontend/.env.example
+
+# Uncomment these if you don't want to store datasets
+# datasets/
+# data/
+# *.csv
+# *.json
+
+# ==================================================
+# Jupyter
+# ==================================================
+*.ipynb_checkpoints
+
+# ==================================================
+# Docker
+# ==================================================
+docker-compose.override.yml
+
+# ==================================================
+# Testing
+# ==================================================
+coverage/
+.nyc_output/
+
+# ==================================================
+# Miscellaneous
+# ==================================================
+*.pid
+*.seed
+*.orig
+
+# ==================================================
+# Separate nested project - its own git repo, own
+# dependencies, kept only as local reference material
+# for porting scraper logic into src/adapters/. Never
+# part of this project's own history.
+# ==================================================
+/src/scraper/
